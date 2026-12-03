@@ -1,0 +1,16 @@
+html {
+    --top: #190C3F;
+    --bottom: #4482C8;
+    background:
+        url(/assets/hydra-dunes.png) bottom no-repeat,
+        linear-gradient(180deg, var(--top) 0%, var(--bottom) 100%);
+    background-size: contain;
+}
+
+h1 {
+    text-align: center;
+}
+
+h1 img {
+    max-width: 80%;
+}

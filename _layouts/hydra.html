@@ -1,0 +1,15 @@
+---
+layout: default
+---
+<link rel="stylesheet" href="{{ '/assets/hydra.css' | relative_url }}">
+
+<main class="hydra page-content" aria-label="Content">
+    <h1>
+        <img src="{{ '/assets/Hydra_Logo.svg' | relative_url }}"
+            alt="Charm the Hydra – a game by Simon Worthington">
+    </h1>
+    <section class="post {{ page.category }}">
+        <time>{{ page.date | date: "%B %e, %Y" }}</time>
+        {{ page.content }}
+    </section>
+</main>

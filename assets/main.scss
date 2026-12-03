@@ -145,6 +145,7 @@ $YELLOW : #FFBF00;
 $GREEN  : #00A60D;
 $PURPLE : #9D00FF;
 $CYAN   : #00E5FF;
+$PORANGE: #EA648D;
 
 /* To-do: make this a parameterised include */
 .code { border-left-color: $BLUE; }
@@ -153,6 +154,7 @@ $CYAN   : #00E5FF;
 .science { border-left-color: $CYAN; }
 .weeknotes { border-left-color: $PURPLE; }
 .fiber { border-left-color: $GREEN; }
+.games { border-left-color: $PORANGE; }
 
 .code a.download-btn { border-color: $BLUE; }
 .technical a.download-btn { border-color: $RED; }
@@ -160,6 +162,7 @@ $CYAN   : #00E5FF;
 .science a.download-btn { border-color: $CYAN; }
 .weeknotes a.download-btn { border-color: $PURPLE; }
 .fiber a.download-btn { border-color: $GREEN; }
+.games a.download-btn { border-color: $PORANGE; }
 
 .download-btn {
   border-style: solid;
